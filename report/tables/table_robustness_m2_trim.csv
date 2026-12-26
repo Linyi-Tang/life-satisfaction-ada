@@ -1,0 +1,3 @@
+Model,N_Train,Number_of_Restrictions,F_Statistic,P_Value
+M2 (All valid values),30877,9,1.202286525887039,0.28825564527268205
+M2 (Education <= 30),30807,9,1.211219665272171,0.28260584229075814
